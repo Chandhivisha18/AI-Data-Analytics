@@ -1,0 +1,151 @@
+order_id,order_date,product,category,region,city,customer_segment,quantity,unit_price,discount_pct,payment_method,sales_rep,sales_amount,cost_amount,profit
+ORD-0001,2026-02-22,Laptop,Electronics,East,Kolkata,Small Business,4,65000,0,Cash,Aarav,260000.0,192000,68000.0
+ORD-0002,2026-09-16,Mouse,Accessories,North,Delhi,Small Business,4,900,0,UPI,Rohan,3600.0,1680,1920.0
+ORD-0003,2026-05-23,Bookshelf,Furniture,West,Mumbai,Consumer,8,6500,15,Credit Card,Sana,44200.0,31200,13000.0
+ORD-0004,2026-02-22,Keyboard,Accessories,East,Kolkata,Consumer,4,1800,5,Net Banking,Aarav,6840.0,3400,3440.0
+ORD-0005,2026-10-02,Printer Paper,Office Supplies,East,Kolkata,Consumer,12,380,10,Net Banking,Aarav,4104.0,2880,1224.0
+ORD-0006,2026-04-27,Printer Paper,Office Supplies,South,Hyderabad,Corporate,2,380,0,UPI,Diya,760.0,480,280.0
+ORD-0007,2026-03-25,Monitor,Electronics,East,Bhubaneswar,Corporate,11,14000,5,Debit Card,Diya,146300.0,104500,41800.0
+ORD-0008,2026-03-25,Notebook,Office Supplies,South,Hyderabad,Corporate,12,120,0,Net Banking,Ishaan,1440.0,660,780.0
+ORD-0009,2026-06-11,Bookshelf,Furniture,East,Kolkata,Corporate,4,6500,0,Debit Card,Aarav,26000.0,15600,10400.0
+ORD-0010,2026-07-22,Bookshelf,Furniture,East,Kolkata,Small Business,11,6500,10,Net Banking,Diya,64350.0,42900,21450.0
+ORD-0011,2026-05-15,Pen Set,Office Supplies,South,Hyderabad,Small Business,9,250,15,Cash,Meera,1912.5,990,922.5
+ORD-0012,2026-02-16,Keyboard,Accessories,South,Chennai,Consumer,9,1800,10,UPI,Diya,14580.0,7650,6930.0
+ORD-0013,2026-07-15,Bookshelf,Furniture,West,Ahmedabad,Small Business,2,6500,10,Net Banking,Rohan,11700.0,7800,3900.0
+ORD-0014,2026-11-25,Notebook,Office Supplies,North,Chandigarh,Corporate,9,120,5,UPI,Ishaan,1026.0,495,531.0
+ORD-0015,2026-05-15,Mouse,Accessories,West,Mumbai,Small Business,12,900,20,Credit Card,Rohan,8640.0,5040,3600.0
+ORD-0016,2026-10-04,Headphones,Electronics,South,Chennai,Small Business,6,2500,0,UPI,Rohan,15000.0,7200,7800.0
+ORD-0017,2026-05-03,Desk Organizer,Office Supplies,North,Delhi,Consumer,6,650,5,Credit Card,Rohan,3705.0,1920,1785.0
+ORD-0018,2026-03-07,Laptop,Electronics,West,Mumbai,Small Business,9,65000,0,Net Banking,Rohan,585000.0,432000,153000.0
+ORD-0019,2026-04-13,Desk,Furniture,West,Mumbai,Small Business,9,12000,20,Debit Card,Meera,86400.0,70200,16200.0
+ORD-0020,2026-02-02,Desk Organizer,Office Supplies,West,Mumbai,Corporate,4,650,0,UPI,Rohan,2600.0,1280,1320.0
+ORD-0021,2026-11-20,Bookshelf,Furniture,South,Chennai,Consumer,2,6500,20,Credit Card,Aarav,10400.0,7800,2600.0
+ORD-0022,2026-09-06,Headphones,Electronics,North,Chandigarh,Consumer,4,2500,5,Cash,Diya,9500.0,4800,4700.0
+ORD-0023,2026-02-19,Mouse,Accessories,West,Pune,Small Business,4,900,0,Net Banking,Ishaan,3600.0,1680,1920.0
+ORD-0024,2026-11-27,Keyboard,Accessories,West,Ahmedabad,Consumer,1,1800,20,UPI,Meera,1440.0,850,590.0
+ORD-0025,2026-08-18,Notebook,Office Supplies,South,Chennai,Consumer,4,120,15,Net Banking,Diya,408.0,220,188.0
+ORD-0026,2026-02-20,Desk Organizer,Office Supplies,South,Chennai,Consumer,8,650,15,Cash,Aarav,4420.0,2560,1860.0
+ORD-0027,2026-04-20,Smartphone,Electronics,South,Bengaluru,Corporate,8,28000,10,UPI,Diya,201600.0,152000,49600.0
+ORD-0028,2026-08-05,Mouse,Accessories,West,Pune,Small Business,8,900,5,Cash,Sana,6840.0,3360,3480.0
+ORD-0029,2026-10-24,Mouse,Accessories,South,Bengaluru,Small Business,4,900,0,Cash,Aarav,3600.0,1680,1920.0
+ORD-0030,2026-09-29,Notebook,Office Supplies,North,Chandigarh,Consumer,8,120,15,UPI,Rohan,816.0,440,376.0
+ORD-0031,2026-05-01,Smartphone,Electronics,North,Chandigarh,Corporate,2,28000,20,UPI,Rohan,44800.0,38000,6800.0
+ORD-0032,2026-10-26,Bookshelf,Furniture,North,Chandigarh,Small Business,2,6500,10,Cash,Ishaan,11700.0,7800,3900.0
+ORD-0033,2026-03-09,Pen Set,Office Supplies,East,Kolkata,Small Business,5,250,10,Debit Card,Meera,1125.0,550,575.0
+ORD-0034,2026-02-21,Notebook,Office Supplies,North,Jaipur,Consumer,10,120,15,Cash,Diya,1020.0,550,470.0
+ORD-0035,2026-05-26,Pen Set,Office Supplies,East,Kolkata,Consumer,4,250,5,Net Banking,Rohan,950.0,440,510.0
+ORD-0036,2026-05-16,Notebook,Office Supplies,East,Patna,Consumer,2,120,0,UPI,Sana,240.0,110,130.0
+ORD-0037,2026-06-25,Desk,Furniture,East,Patna,Consumer,4,12000,20,Debit Card,Rohan,38400.0,31200,7200.0
+ORD-0038,2026-05-22,Keyboard,Accessories,North,Delhi,Consumer,11,1800,10,UPI,Ishaan,17820.0,9350,8470.0
+ORD-0039,2026-10-10,Bookshelf,Furniture,East,Kolkata,Small Business,12,6500,10,Net Banking,Rohan,70200.0,46800,23400.0
+ORD-0040,2026-01-19,Laptop,Electronics,North,Chandigarh,Corporate,3,65000,15,Cash,Rohan,165750.0,144000,21750.0
+ORD-0041,2026-01-21,Desk,Furniture,South,Chennai,Corporate,5,12000,5,Credit Card,Sana,57000.0,39000,18000.0
+ORD-0042,2026-11-14,Bookshelf,Furniture,North,Jaipur,Small Business,9,6500,10,Credit Card,Diya,52650.0,35100,17550.0
+ORD-0043,2026-06-20,Office Chair,Furniture,West,Mumbai,Corporate,3,8500,20,Credit Card,Ishaan,20400.0,15600,4800.0
+ORD-0044,2026-04-24,Bookshelf,Furniture,North,Jaipur,Consumer,1,6500,10,Net Banking,Ishaan,5850.0,3900,1950.0
+ORD-0045,2026-07-24,Pen Set,Office Supplies,South,Chennai,Corporate,11,250,0,Debit Card,Aarav,2750.0,1210,1540.0
+ORD-0046,2026-01-15,Printer Paper,Office Supplies,West,Ahmedabad,Consumer,9,380,5,Debit Card,Diya,3249.0,2160,1089.0
+ORD-0047,2026-06-10,Notebook,Office Supplies,North,Chandigarh,Corporate,7,120,5,Cash,Rohan,798.0,385,413.0
+ORD-0048,2026-08-12,Monitor,Electronics,South,Bengaluru,Consumer,1,14000,20,Cash,Rohan,11200.0,9500,1700.0
+ORD-0049,2026-11-16,Desk,Furniture,West,Mumbai,Corporate,11,12000,5,UPI,Sana,125400.0,85800,39600.0
+ORD-0050,2026-06-01,Printer Paper,Office Supplies,West,Pune,Small Business,7,380,20,Credit Card,Diya,2128.0,1680,448.0
+ORD-0051,2026-11-12,USB Hub,Accessories,West,Ahmedabad,Small Business,12,1300,0,Debit Card,Meera,15600.0,7440,8160.0
+ORD-0052,2026-11-07,Headphones,Electronics,East,Kolkata,Small Business,7,2500,15,Debit Card,Meera,14875.0,8400,6475.0
+ORD-0053,2026-03-28,Keyboard,Accessories,South,Hyderabad,Small Business,8,1800,20,UPI,Ishaan,11520.0,6800,4720.0
+ORD-0054,2026-04-12,Notebook,Office Supplies,South,Hyderabad,Consumer,5,120,0,UPI,Aarav,600.0,275,325.0
+ORD-0055,2026-10-22,Desk,Furniture,North,Jaipur,Consumer,7,12000,20,Net Banking,Meera,67200.0,54600,12600.0
+ORD-0056,2026-02-24,Mouse,Accessories,South,Hyderabad,Corporate,12,900,0,Credit Card,Diya,10800.0,5040,5760.0
+ORD-0057,2026-08-26,Mouse,Accessories,South,Chennai,Small Business,8,900,0,Cash,Rohan,7200.0,3360,3840.0
+ORD-0058,2026-09-01,Desk Organizer,Office Supplies,West,Ahmedabad,Corporate,8,650,0,Debit Card,Diya,5200.0,2560,2640.0
+ORD-0059,2026-05-27,Desk Organizer,Office Supplies,South,Bengaluru,Consumer,8,650,0,Debit Card,Ishaan,5200.0,2560,2640.0
+ORD-0060,2026-03-20,Notebook,Office Supplies,South,Chennai,Small Business,4,120,10,Credit Card,Aarav,432.0,220,212.0
+ORD-0061,2026-02-01,Keyboard,Accessories,East,Patna,Consumer,8,1800,10,Net Banking,Meera,12960.0,6800,6160.0
+ORD-0062,2026-07-19,Monitor,Electronics,West,Mumbai,Corporate,6,14000,5,Cash,Sana,79800.0,57000,22800.0
+ORD-0063,2026-01-15,Desk,Furniture,South,Bengaluru,Corporate,7,12000,10,Debit Card,Sana,75600.0,54600,21000.0
+ORD-0064,2026-10-01,USB Hub,Accessories,South,Bengaluru,Consumer,3,1300,15,Net Banking,Rohan,3315.0,1860,1455.0
+ORD-0065,2026-01-26,Laptop,Electronics,West,Mumbai,Corporate,8,65000,0,Net Banking,Ishaan,520000.0,384000,136000.0
+ORD-0066,2026-08-04,Desk,Furniture,East,Bhubaneswar,Corporate,7,12000,5,UPI,Meera,79800.0,54600,25200.0
+ORD-0067,2026-11-30,Laptop,Electronics,East,Kolkata,Consumer,11,65000,0,UPI,Diya,715000.0,528000,187000.0
+ORD-0068,2026-02-28,Office Chair,Furniture,South,Chennai,Small Business,3,8500,10,Credit Card,Meera,22950.0,15600,7350.0
+ORD-0069,2026-02-28,Printer Paper,Office Supplies,South,Hyderabad,Consumer,10,380,20,Debit Card,Aarav,3040.0,2400,640.0
+ORD-0070,2026-02-08,Headphones,Electronics,West,Pune,Small Business,12,2500,0,Credit Card,Aarav,30000.0,14400,15600.0
+ORD-0071,2026-07-09,Notebook,Office Supplies,North,Jaipur,Consumer,9,120,10,Cash,Sana,972.0,495,477.0
+ORD-0072,2026-07-05,Notebook,Office Supplies,West,Pune,Small Business,2,120,10,Net Banking,Sana,216.0,110,106.0
+ORD-0073,2026-05-19,Desk,Furniture,South,Hyderabad,Small Business,9,12000,20,Cash,Meera,86400.0,70200,16200.0
+ORD-0074,2026-05-23,Keyboard,Accessories,East,Bhubaneswar,Corporate,4,1800,0,Credit Card,Meera,7200.0,3400,3800.0
+ORD-0075,2026-09-07,Keyboard,Accessories,North,Jaipur,Consumer,6,1800,0,Debit Card,Ishaan,10800.0,5100,5700.0
+ORD-0076,2026-04-08,Printer Paper,Office Supplies,East,Patna,Consumer,1,380,15,Credit Card,Sana,323.0,240,83.0
+ORD-0077,2026-09-09,Keyboard,Accessories,South,Hyderabad,Corporate,8,1800,20,UPI,Aarav,11520.0,6800,4720.0
+ORD-0078,2026-10-25,Pen Set,Office Supplies,West,Ahmedabad,Corporate,4,250,5,Net Banking,Rohan,950.0,440,510.0
+ORD-0079,2026-05-19,Desk Organizer,Office Supplies,East,Bhubaneswar,Corporate,12,650,10,Debit Card,Diya,7020.0,3840,3180.0
+ORD-0080,2026-04-05,Smartphone,Electronics,East,Kolkata,Consumer,12,28000,15,Credit Card,Sana,285600.0,228000,57600.0
+ORD-0081,2026-04-27,Keyboard,Accessories,East,Kolkata,Corporate,4,1800,5,Credit Card,Ishaan,6840.0,3400,3440.0
+ORD-0082,2026-05-30,Smartphone,Electronics,East,Kolkata,Small Business,1,28000,15,Credit Card,Sana,23800.0,19000,4800.0
+ORD-0083,2026-09-03,Mouse,Accessories,North,Chandigarh,Corporate,5,900,10,Debit Card,Diya,4050.0,2100,1950.0
+ORD-0084,2026-09-09,Headphones,Electronics,West,Mumbai,Consumer,2,2500,10,Cash,Sana,4500.0,2400,2100.0
+ORD-0085,2026-05-08,Smartphone,Electronics,South,Hyderabad,Consumer,5,28000,0,Cash,Meera,140000.0,95000,45000.0
+ORD-0086,2026-10-29,Bookshelf,Furniture,West,Pune,Corporate,8,6500,5,Debit Card,Rohan,49400.0,31200,18200.0
+ORD-0087,2026-02-11,Laptop,Electronics,South,Hyderabad,Consumer,4,65000,5,Credit Card,Diya,247000.0,192000,55000.0
+ORD-0088,2026-11-01,Smartphone,Electronics,North,Jaipur,Corporate,8,28000,20,Debit Card,Aarav,179200.0,152000,27200.0
+ORD-0089,2026-04-30,Desk,Furniture,East,Patna,Corporate,8,12000,0,Cash,Sana,96000.0,62400,33600.0
+ORD-0090,2026-03-18,Desk,Furniture,North,Chandigarh,Corporate,4,12000,20,Credit Card,Aarav,38400.0,31200,7200.0
+ORD-0091,2026-05-28,Smartphone,Electronics,East,Patna,Corporate,12,28000,15,UPI,Meera,285600.0,228000,57600.0
+ORD-0092,2026-08-13,Desk Organizer,Office Supplies,East,Patna,Consumer,9,650,10,Cash,Aarav,5265.0,2880,2385.0
+ORD-0093,2026-02-16,USB Hub,Accessories,East,Patna,Consumer,5,1300,0,Cash,Rohan,6500.0,3100,3400.0
+ORD-0094,2026-11-30,Headphones,Electronics,North,Delhi,Corporate,8,2500,15,Debit Card,Diya,17000.0,9600,7400.0
+ORD-0095,2026-07-29,USB Hub,Accessories,West,Mumbai,Corporate,8,1300,5,Debit Card,Sana,9880.0,4960,4920.0
+ORD-0096,2026-05-28,Smartphone,Electronics,East,Bhubaneswar,Small Business,12,28000,10,Net Banking,Rohan,302400.0,228000,74400.0
+ORD-0097,2026-03-01,Monitor,Electronics,North,Jaipur,Corporate,5,14000,5,Cash,Aarav,66500.0,47500,19000.0
+ORD-0098,2026-11-15,Keyboard,Accessories,North,Delhi,Corporate,9,1800,5,Net Banking,Aarav,15390.0,7650,7740.0
+ORD-0099,2026-09-06,Desk,Furniture,South,Bengaluru,Consumer,8,12000,20,UPI,Sana,76800.0,62400,14400.0
+ORD-0100,2026-10-10,Bookshelf,Furniture,South,Bengaluru,Corporate,9,6500,0,UPI,Diya,58500.0,35100,23400.0
+ORD-0101,2026-05-30,Monitor,Electronics,North,Chandigarh,Small Business,3,14000,10,Debit Card,Meera,37800.0,28500,9300.0
+ORD-0102,2026-07-16,Keyboard,Accessories,South,Bengaluru,Consumer,9,1800,0,Cash,Rohan,16200.0,7650,8550.0
+ORD-0103,2026-05-17,Office Chair,Furniture,East,Bhubaneswar,Consumer,6,8500,15,Debit Card,Sana,43350.0,31200,12150.0
+ORD-0104,2026-06-26,Desk Organizer,Office Supplies,South,Bengaluru,Corporate,9,650,10,Cash,Rohan,5265.0,2880,2385.0
+ORD-0105,2026-10-20,Keyboard,Accessories,East,Kolkata,Corporate,12,1800,0,Credit Card,Meera,21600.0,10200,11400.0
+ORD-0106,2026-11-30,Headphones,Electronics,West,Ahmedabad,Consumer,7,2500,10,Net Banking,Aarav,15750.0,8400,7350.0
+ORD-0107,2026-09-27,Bookshelf,Furniture,East,Kolkata,Corporate,8,6500,0,UPI,Sana,52000.0,31200,20800.0
+ORD-0108,2026-06-23,Desk,Furniture,South,Chennai,Small Business,8,12000,5,Net Banking,Sana,91200.0,62400,28800.0
+ORD-0109,2026-09-07,Headphones,Electronics,West,Pune,Small Business,11,2500,20,UPI,Rohan,22000.0,13200,8800.0
+ORD-0110,2026-08-11,Smartphone,Electronics,East,Kolkata,Consumer,12,28000,0,UPI,Meera,336000.0,228000,108000.0
+ORD-0111,2026-01-29,Bookshelf,Furniture,East,Kolkata,Corporate,1,6500,5,Debit Card,Ishaan,6175.0,3900,2275.0
+ORD-0112,2026-04-03,Mouse,Accessories,South,Hyderabad,Consumer,7,900,15,Credit Card,Aarav,5355.0,2940,2415.0
+ORD-0113,2026-04-29,USB Hub,Accessories,South,Bengaluru,Corporate,10,1300,0,Debit Card,Meera,13000.0,6200,6800.0
+ORD-0114,2026-03-22,Notebook,Office Supplies,West,Pune,Consumer,11,120,15,Net Banking,Ishaan,1122.0,605,517.0
+ORD-0115,2026-07-16,Desk Organizer,Office Supplies,East,Bhubaneswar,Corporate,5,650,0,UPI,Diya,3250.0,1600,1650.0
+ORD-0116,2026-06-01,USB Hub,Accessories,East,Patna,Consumer,5,1300,20,Net Banking,Ishaan,5200.0,3100,2100.0
+ORD-0117,2026-06-30,Laptop,Electronics,West,Pune,Consumer,4,65000,15,Credit Card,Rohan,221000.0,192000,29000.0
+ORD-0118,2026-06-08,Pen Set,Office Supplies,North,Chandigarh,Corporate,11,250,0,UPI,Rohan,2750.0,1210,1540.0
+ORD-0119,2026-08-01,Pen Set,Office Supplies,North,Jaipur,Consumer,6,250,20,Credit Card,Diya,1200.0,660,540.0
+ORD-0120,2026-06-23,Printer Paper,Office Supplies,South,Bengaluru,Consumer,8,380,5,Net Banking,Aarav,2888.0,1920,968.0
+ORD-0121,2026-07-22,Office Chair,Furniture,West,Ahmedabad,Consumer,6,8500,0,Debit Card,Rohan,51000.0,31200,19800.0
+ORD-0122,2026-05-15,Monitor,Electronics,East,Patna,Small Business,12,14000,20,Net Banking,Sana,134400.0,114000,20400.0
+ORD-0123,2026-10-15,Notebook,Office Supplies,South,Bengaluru,Corporate,1,120,15,Cash,Diya,102.0,55,47.0
+ORD-0124,2026-03-13,Monitor,Electronics,East,Patna,Consumer,7,14000,0,UPI,Ishaan,98000.0,66500,31500.0
+ORD-0125,2026-07-18,Mouse,Accessories,North,Delhi,Corporate,9,900,0,Debit Card,Sana,8100.0,3780,4320.0
+ORD-0126,2026-09-08,USB Hub,Accessories,South,Bengaluru,Small Business,11,1300,0,Net Banking,Ishaan,14300.0,6820,7480.0
+ORD-0127,2026-07-05,Headphones,Electronics,South,Bengaluru,Consumer,8,2500,0,Debit Card,Rohan,20000.0,9600,10400.0
+ORD-0128,2026-08-21,Notebook,Office Supplies,West,Pune,Consumer,4,120,0,Credit Card,Sana,480.0,220,260.0
+ORD-0129,2026-04-16,Laptop,Electronics,East,Kolkata,Consumer,3,65000,15,Cash,Diya,165750.0,144000,21750.0
+ORD-0130,2026-05-22,Office Chair,Furniture,East,Kolkata,Consumer,10,8500,0,Credit Card,Rohan,85000.0,52000,33000.0
+ORD-0131,2026-01-08,Pen Set,Office Supplies,North,Chandigarh,Corporate,1,250,0,Credit Card,Rohan,250.0,110,140.0
+ORD-0132,2026-08-04,Notebook,Office Supplies,South,Bengaluru,Small Business,1,120,0,UPI,Sana,120.0,55,65.0
+ORD-0133,2026-02-25,Monitor,Electronics,West,Pune,Corporate,9,14000,15,Cash,Diya,107100.0,85500,21600.0
+ORD-0134,2026-09-03,Headphones,Electronics,West,Ahmedabad,Corporate,1,2500,0,Net Banking,Sana,2500.0,1200,1300.0
+ORD-0135,2026-11-08,Monitor,Electronics,West,Mumbai,Consumer,2,14000,5,UPI,Diya,26600.0,19000,7600.0
+ORD-0136,2026-08-21,Printer Paper,Office Supplies,West,Ahmedabad,Small Business,9,380,5,Cash,Meera,3249.0,2160,1089.0
+ORD-0137,2026-07-31,Laptop,Electronics,South,Bengaluru,Corporate,8,65000,0,Net Banking,Meera,520000.0,384000,136000.0
+ORD-0138,2026-05-11,USB Hub,Accessories,North,Jaipur,Corporate,7,1300,5,Credit Card,Sana,8645.0,4340,4305.0
+ORD-0139,2026-02-19,Mouse,Accessories,North,Delhi,Small Business,2,900,10,Debit Card,Diya,1620.0,840,780.0
+ORD-0140,2026-08-05,Headphones,Electronics,North,Jaipur,Small Business,6,2500,20,UPI,Ishaan,12000.0,7200,4800.0
+ORD-0141,2026-03-21,Printer Paper,Office Supplies,North,Chandigarh,Small Business,9,380,0,Net Banking,Diya,3420.0,2160,1260.0
+ORD-0142,2026-04-26,Headphones,Electronics,East,Kolkata,Corporate,5,2500,15,Cash,Rohan,10625.0,6000,4625.0
+ORD-0143,2026-06-08,Headphones,Electronics,North,Delhi,Corporate,5,2500,20,Debit Card,Aarav,10000.0,6000,4000.0
+ORD-0144,2026-11-21,Office Chair,Furniture,West,Mumbai,Consumer,3,8500,20,UPI,Sana,20400.0,15600,4800.0
+ORD-0145,2026-07-09,Desk,Furniture,West,Pune,Corporate,6,12000,0,Debit Card,Rohan,72000.0,46800,25200.0
+ORD-0146,2026-02-11,Laptop,Electronics,South,Chennai,Corporate,10,65000,0,Net Banking,Sana,650000.0,480000,170000.0
+ORD-0147,2026-09-20,Keyboard,Accessories,West,Pune,Consumer,5,1800,0,Debit Card,Meera,9000.0,4250,4750.0
+ORD-0148,2026-01-24,Headphones,Electronics,West,Ahmedabad,Consumer,11,2500,5,Net Banking,Rohan,26125.0,13200,12925.0
+ORD-0149,2026-05-11,Laptop,Electronics,South,Bengaluru,Corporate,4,65000,0,Debit Card,Aarav,260000.0,192000,68000.0
+ORD-0150,2026-09-30,Monitor,Electronics,West,Mumbai,Small Business,3,14000,10,Credit Card,Rohan,37800.0,28500,9300.0

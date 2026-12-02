@@ -1,0 +1,7 @@
+
+OrderID,Product,Category,Quantity,UnitPrice,Region
+1001,Laptop,Electronics,2,55000,Chennai
+1002,Mouse,Accessories,5,800,Bangalore
+1003,Keyboard,Accessories,3,1500,Hyderabad
+1004,Monitor,Electronics,2,12000,Chennai
+1005,Headphones,Accessories,4,2500,Mumbai
